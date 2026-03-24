@@ -1,6 +1,6 @@
 # Next.js Learning Plan - 20 Hour Intensive
 
-A comprehensive, interactive learning roadmap for mastering Next.js in 20 hours.
+A comprehensive, interactive learning roadmap for mastering Next.js in 20 hours, built with React 19 + Vite.
 
 ## Project Overview
 
@@ -40,28 +40,35 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to view the app.
+The dev server will open automatically at [http://localhost:3000](http://localhost:3000).
 
 ### Build for Production
 
 ```bash
 npm run build
-npm start
+```
+
+The optimized build will be in the `dist/` folder.
+
+### Preview Production Build
+
+```bash
+npm run preview
 ```
 
 ## Project Structure
 
 ```
 next-js-learning-plan/
-├── app/
-│   ├── layout.tsx          # Root layout
-│   └── page.tsx            # Home page
-├── components/
-│   └── NextJSPlan.jsx      # Main learning plan component
-├── public/                 # Static assets
+├── src/
+│   ├── components/
+│   │   └── NextJSPlan.jsx    # Main learning plan component
+│   ├── App.jsx               # Root app component
+│   └── main.jsx              # Entry point
+├── public/                   # Static assets
+├── index.html                # HTML entry point
+├── vite.config.js            # Vite configuration
 ├── package.json
-├── next.config.js
-├── tsconfig.json
 └── README.md
 ```
 
@@ -89,12 +96,24 @@ After completing all 10 sessions, build one of these projects to apply everythin
 - 📝 Simple CMS blog
 - 💰 Expense tracker
 
-## Technologies Used
+## Technologies
 
-- **Next.js 14** — React framework
-- **React 18** — UI library
-- **TypeScript** — Type safety
-- **CSS-in-JS** — Inline styling
+- **React 19** — Latest React with new features
+- **Vite 5** — Next-generation build tool
+- **CSS-in-JS** — Inline styling for the learning plan interface
+
+## Development Workflow
+
+1. **Edit components** in `src/components/`
+2. **Vite hot module replacement** automatically refreshes as you save
+3. **Open DevTools** (F12) to debug
+4. **Build for production**: `npm run build`
+
+## Resources
+
+- [React Documentation](https://react.dev)
+- [Vite Documentation](https://vitejs.dev)
+- [Next.js Documentation](https://nextjs.org/docs)
 
 ## Notes
 
@@ -102,6 +121,7 @@ After completing all 10 sessions, build one of these projects to apply everythin
 - Skip nothing in this curriculum; skip everything else
 - Each session builds on previous ones
 - The final project is where real learning happens
+- All styling is included inline in the component for simplicity
 
 ## License
 
@@ -110,3 +130,4 @@ MIT
 ---
 
 **Made for:** Focused, intense learning. Not for tutorials that meander.
+Built with React 19 + Vite for maximum simplicity and speed.

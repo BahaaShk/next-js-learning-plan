@@ -14,7 +14,15 @@ npm install
 npm run dev
 ```
 
-The app will be available at `http://localhost:3000`
+The app will automatically open at http://localhost:3000
+
+### 3. Build for Production
+
+```bash
+npm run build
+```
+
+Creates optimized build in `dist/` folder
 
 ### 3. (Optional) Set Up Version Control
 
@@ -29,22 +37,22 @@ git push -u origin main
 
 ## Project Structure Explained
 
-- **app/** - App Router directory (pages, layouts, API routes)
-  - `page.tsx` - Home page
-  - `layout.tsx` - Root layout (shared UI wrapper)
-- **components/** - Reusable React components
-  - `NextJSPlan.jsx` - Main learning plan interactive component
-- **public/** - Static files (images, icons, etc.)
-- **package.json** - Project dependencies and scripts
-- **.env.local** - Local environment variables (not in Git)
-- **.gitignore** - Files Git should ignore
+- **src/** - Source code (Vite standard)
+  - `main.jsx` - Entry point
+  - `App.jsx` - Root component
+  - `components/` - React components
+- **index.html** - HTML entry
+- **public/** - Static assets
+- **vite.config.js** - Vite config
+- **.gitignore** - Git ignore rules
 
 ## Development Workflow
 
 1. **Edit components** in `components/` or pages in `app/`
-2. **Next.js hot reload** automatically refreshes as you save
-3. **Open DevTools** (F12) to debug and test
-4. **Build for production**: `npm run build` then `npm start`
+2. **Next** in `src/components/`
+3. **Vite hot reload** refreshes automatically
+4. **Debug** with DevTools (F12)
+5. **Build** with `npm run build
 
 ## Next Steps
 
@@ -56,28 +64,26 @@ git push -u origin main
 ## Useful Commands
 
 ```bash
-# Development
-npm run dev          # Start dev server on port 3000
-
-# Production
+npm run dev          # Start dev server (port 3000)
 npm run build        # Create optimized build
-npm start            # Start production server
-
-# Linting (if configured)
-npm run lint         # Check code quality
-
-# Git
-git status           # Check changed files
-git add .            # Stage all changes
-git commit -m "msg"  # Create a commit
+npm run preview      # Preview production build
+git status           # Check changes
+git add .            # Stage all
+git commit -m "msg"  # Commit
 git push             # Push to remote
 ```
 
+## Tech Stack
+
+- **React 19** - Latest React
+- **Vite** - Lightning-fast build tool
+- **JavaScript/JSX** - No TypeScript overhead
+
 ## Resources
 
-- [Next.js Documentation](https://nextjs.org/docs)
-- [React Documentation](https://react.dev)
-- [TypeScript Handbook](https://www.typescriptlang.org/docs/)
+- [React Docs](https://react.dev)
+- [Vite Docs](https://vitejs.dev)
+- [Next.js Docs](https://nextjs.org/docs)
 
 ## Need Help?
 
