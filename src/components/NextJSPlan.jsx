@@ -304,7 +304,7 @@ export default function NextJSPlan() {
   return (
     <div
       style={{
-        fontFamily: "'Georgia', 'Times New Roman', serif",
+        fontFamily: "'JetBrains Mono', 'Times New Roman', serif",
         background: "#0a0a0f",
         minHeight: "100vh",
         color: "#e8e4dc",
@@ -312,7 +312,7 @@ export default function NextJSPlan() {
       }}
     >
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=JetBrains+Mono:wght@400;500&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap');
 
         * { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -476,6 +476,8 @@ export default function NextJSPlan() {
                 background: "rgba(255,107,53,0.1)",
                 color: "#FF6B35",
                 border: "1px solid rgba(255,107,53,0.2)",
+                fontFamily:"monospace",
+                "fontSize":"16px"
               }}
             >
               20-Hour Intensive
@@ -483,7 +485,7 @@ export default function NextJSPlan() {
           </div>
           <h1
             style={{
-              fontFamily: "'Playfair Display', serif",
+              fontFamily: "monospace",
               fontSize: "clamp(32px, 6vw, 56px)",
               fontWeight: 900,
               lineHeight: 1.05,
@@ -528,7 +530,7 @@ export default function NextJSPlan() {
               <div key={s.label} className="stat-box" style={{ minWidth: 90 }}>
                 <div
                   style={{
-                    fontFamily: "'Playfair Display', serif",
+                    fontFamily: "monospace",
                     fontSize: 24,
                     fontWeight: 700,
                     color: "#e8e4dc",
@@ -574,8 +576,8 @@ export default function NextJSPlan() {
               </span>
               <span
                 style={{
-                  fontFamily: "'JetBrains Mono', monospace",
-                  fontSize: 11,
+                  fontFamily: "revert",
+                  fontSize: 13,
                   color: "#FF6B35",
                 }}
               >
@@ -647,7 +649,7 @@ export default function NextJSPlan() {
                   {/* Session number */}
                   <div
                     style={{
-                      fontFamily: "'Playfair Display', serif",
+                      fontFamily: "monospace",
                       fontSize: 28,
                       fontWeight: 900,
                       color: isComplete ? session.color : "#22222e",
@@ -671,7 +673,7 @@ export default function NextJSPlan() {
                     >
                       <span
                         style={{
-                          fontFamily: "'Playfair Display', serif",
+                          fontFamily: "monospace",
                           fontSize: 16,
                           fontWeight: 700,
                           color: "#e8e4dc",
@@ -686,6 +688,7 @@ export default function NextJSPlan() {
                           background: `${session.color}15`,
                           color: session.color,
                           border: `1px solid ${session.color}30`,
+                          fontSize:"12px"
                         }}
                       >
                         {session.hours}
@@ -694,7 +697,7 @@ export default function NextJSPlan() {
                     <div
                       style={{
                         fontFamily: "'JetBrains Mono', monospace",
-                        fontSize: 11,
+                        fontSize: 13,
                         color: "#44445a",
                         marginTop: 3,
                       }}
@@ -911,7 +914,7 @@ export default function NextJSPlan() {
           >
             <div
               style={{
-                fontFamily: "'Playfair Display', serif",
+                fontFamily: "monospace",
                 fontSize: 16,
                 fontWeight: 700,
                 color: "#e8e4dc",
@@ -981,7 +984,7 @@ export default function NextJSPlan() {
           >
             <div
               style={{
-                fontFamily: "'Playfair Display', serif",
+                fontFamily: "monospace",
                 fontSize: 16,
                 fontWeight: 700,
                 color: "#e8e4dc",
