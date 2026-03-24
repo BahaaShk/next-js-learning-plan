@@ -75,6 +75,7 @@ Each of the 10 sessions includes:
 - **Why It Matters** — Context and relevance
 
 Follow the daily schedule:
+
 - **Days 1–5** → 1 session per day (2h focused work)
 - **Days 6–10** → 1 session per day (2h focused work)
 - **End of week 2** → Build 1 full-stack app to consolidate learning

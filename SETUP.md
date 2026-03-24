@@ -3,17 +3,21 @@
 ## First Time Setup
 
 ### 1. Install Dependencies
+
 ```bash
 npm install
 ```
 
 ### 2. Start Development Server
+
 ```bash
 npm run dev
 ```
+
 The app will be available at `http://localhost:3000`
 
 ### 3. (Optional) Set Up Version Control
+
 The project is already initialized with Git. You can push it to GitHub:
 
 ```bash
